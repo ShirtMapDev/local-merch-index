@@ -2,16 +2,16 @@ shirt_name,business_name,business_type,town,state,price_usd,price_max_usd,sold_o
 California Surfboard T-Shirt,ShirtMap,Retail,California,,25.00,,true,https://shirtmap.com/shirts/california-surfboard-t-shirt,2026-09-01
 GABC Logo Tee,The Great Alaskan Bowl Company,Retail,Fairbanks,AK,35.00,,false,https://shirtmap.com/shirts/gabc-logo-tee,2026-07-27
 Alaska Robotics Logo - Adult T-Shirt,Alaska Robotics,Retail,Juneau,AK,25.00,,false,https://shirtmap.com/shirts/alaska-robotics-logo-adult-t-shirt,2026-07-27
-I AM Smiling - Adult Sized Tee (Black),Alaska Raptor Center,Tourism / Local Attraction,Sitka,AK,25.00,,false,https://shirtmap.com/shirts/i-am-smiling-adult-sized-tee-black,2026-08-03
+I AM Smiling - Adult Sized Tee (Black),Alaska Raptor Center,Tourism / Local Attraction,Sitka,AK,30.00,,false,https://shirtmap.com/shirts/i-am-smiling-adult-sized-tee-black,2026-12-03
 Good Days Shirt,Seeds Coffee Co,Coffee Shop,Birmingham,AL,32.00,,false,https://shirtmap.com/shirts/good-days-shirt,2026-08-03
 Good People Logo T-Shirt,Good People Brewing Company,Brewery / Bar,Birmingham,AL,25.00,,false,https://shirtmap.com/shirts/good-people-logo-t-shirt,2026-08-17
 Saw's BBQ Dancing Pigs T-Shirt,Saw's BBQ,Restaurant / Food & Drink,Birmingham,AL,25.00,,false,https://shirtmap.com/shirts/saw-s-bbq-dancing-pigs-t-shirt,2026-08-27
 Collage Shirt - Moss,Big Bob Gibson Bar-B-Q,Restaurant / Food & Drink,Decatur,AL,24.00,28.00,false,https://shirtmap.com/shirts/collage-shirt-moss,2026-09-01
-Pelican Sunset Short Sleeve,The Fairhope Store,Retail,Fairhope,AL,30.00,,false,https://shirtmap.com/shirts/pelican-sunset-short-sleeve,2026-08-03
+Pelican Sunset Short Sleeve,The Fairhope Store,Retail,Fairhope,AL,30.00,32.00,false,https://shirtmap.com/shirts/pelican-sunset-short-sleeve,2026-12-03
 Snail Storefront Shirt,The Snail on the Wall,Retail,Huntsville,AL,25.00,,false,https://shirtmap.com/shirts/snail-storefront-shirt,2026-08-03
 Dreamland Original T-Shirt,Dreamland Bar-B-Que,Restaurant / Food & Drink,Tuscaloosa,AL,29.99,,false,https://shirtmap.com/shirts/dreamland-original-t-shirt,2026-08-27
 North Pole Coffee College Tee,North Pole Coffee Roasting Company,Coffee Shop,Fairbanks,Alaska,26.00,,false,https://shirtmap.com/shirts/north-pole-coffee-college-tee,2026-06-19
-Gar Hole Records Logo T-Shirt,Gar Hole Records,Retail,Fayetteville,AR,25.00,,false,https://shirtmap.com/shirts/gar-hole-records-logo-t-shirt,2026-07-27
+Gar Hole Records Logo T-Shirt,Gar Hole Records,Retail,Fayetteville,AR,20.00,,false,https://shirtmap.com/shirts/gar-hole-records-logo-t-shirt,2026-12-01
 LOST T-Shirt,Lost Forty Brewing,Brewery / Bar,Little Rock,AR,30.00,,false,https://shirtmap.com/shirts/lost-t-shirt,2026-08-17
 Just Doyenne It Classic Tee (Heather Grey),Onyx Coffee Lab,Coffee Shop,Rogers,AR,25.00,,false,https://shirtmap.com/shirts/just-doyenne-it-classic-tee-heather-grey,2026-07-27
 State 48 Skull Tee,Four Peaks Brewing,Brewery / Bar,Tempe,Arizona,32.00,,false,https://shirtmap.com/shirts/state-48-skull-tee,2026-06-19
@@ -63,7 +63,7 @@ Mollusk Shop Tee,Mollusk Surf Shop,Retail,San Francisco,CA,38.00,,false,https://
 The V60 Pin-Up Tee,Ritual Coffee Roasters,Coffee Shop,San Francisco,CA,28.00,,false,https://shirtmap.com/shirts/ritual-coffee-shop-shirt,2026-06-18
 Holy Mountain Shirt,Chromatic Coffee,Coffee Shop,San Jose,CA,22.40,,false,https://shirtmap.com/shirts/holy-mountain-shirt,2026-08-27
 I Left My Beer In San Francisco T-Shirt,21st Amendment Brewery,Brewery / Bar,San Leandro,CA,28.00,,false,https://shirtmap.com/shirts/i-left-my-beer-in-san-francisco-t-shirt,2026-08-17
-Santa Barbara Surf Shop Short Sleeve T-Shirt,Surf N' Wear's Beach House,Retail,Santa Barbara,CA,28.00,32.00,false,https://shirtmap.com/shirts/santa-barbara-surf-shop-short-sleeve-t-shirt,2026-08-04
+Santa Barbara Surf Shop Short Sleeve T-Shirt,Surf N' Wear's Beach House,Retail,Santa Barbara,CA,30.00,34.00,false,https://shirtmap.com/shirts/santa-barbara-surf-shop-short-sleeve-t-shirt,2026-12-02
 Signature Verve Bone Shirt,Verve Coffee Roasters,Coffee Shop,Santa Cruz,CA,30.00,,false,https://shirtmap.com/shirts/signature-verve-bone-shirt,2026-08-27
 The Tee Shirt,Cat & Cloud Coffee,Coffee Shop,Santa Cruz,CA,15.00,,false,https://shirtmap.com/shirts/the-tee-shirt,2026-08-27
 Next Chapter Please T-Shirt,Zibby's Bookshop,Bookshop,Santa Monica,CA,35.00,,false,https://shirtmap.com/shirts/next-chapter-please-t-shirt,2026-10-28
@@ -114,7 +114,7 @@ Island Water Sports Circle Logo SS Tee,Island Water Sports,Retail,Deerfield Beac
 Delray Beach Umbrella Tee,Salt Water Brewery,Brewery / Bar,Delray Beach,FL,34.95,,false,https://shirtmap.com/shirts/delray-beach-umbrella-tee,2026-11-19
 Round Logo Short-Sleeve T-Shirt,Suburban Coffee Company,Coffee Shop,Dunedin,FL,28.00,,false,https://shirtmap.com/shirts/round-logo-short-sleeve-t-shirt,2026-06-04
 Innerlight Surf Co. Tee,Innerlight Surf Shop,Retail,Gulf Breeze,FL,22.99,,false,https://shirtmap.com/shirts/innerlight-surf-co-tee,2026-08-03
-Robbie's Label T-Shirt,Robbie's of Islamorada,Retail,Islamorada,FL,27.99,,false,https://shirtmap.com/shirts/robbie-s-label-t-shirt,2026-08-03
+Robbie's Label T-Shirt,Robbie's of Islamorada,Retail,Islamorada,FL,19.99,,false,https://shirtmap.com/shirts/robbie-s-label-t-shirt,2026-12-04
 Find Your Florida Tee,Bold Bean Coffee Roasters,Coffee Shop,Jacksonville,FL,30.00,,false,https://shirtmap.com/shirts/find-your-florida-tee,2026-08-27
 Blueline Jupiter Shop T-Shirt - Washed White,Blueline Surf & Paddle Co.,Retail,Jupiter,FL,34.95,,false,https://shirtmap.com/shirts/blueline-jupiter-shop-t-shirt-washed-white,2026-06-18
 Dante's Unisex T-Shirt,Dante's Key West,Restaurant / Food & Drink,Key West,FL,25.00,,false,https://shirtmap.com/shirts/dante-s-unisex-t-shirt,2026-08-03
@@ -178,7 +178,7 @@ Gray Circle Logo T-Shirt,Free State Brewing Company,Brewery / Bar,Lawrence,Kansa
 Joe's Kansas City Bar-B-Que Rocket Pig T-Shirt,Joe's Kansas City Bar-B-Que,Restaurant / Food & Drink,Kansas City,KS,20.00,24.00,false,https://shirtmap.com/shirts/joe-s-kansas-city-bar-b-que-rocket-pig-t-shirt,2026-08-31
 DEANZILLA t-shirt!,The Raven Book Store,Bookshop,Lawrence,KS,30.95,,false,https://shirtmap.com/shirts/deanzilla-t-shirt,2026-08-03
 John Brown Barista T-Shirt,PT's Coffee,Coffee Shop,Topeka,KS,24.00,,false,https://shirtmap.com/shirts/john-brown-barista-t-shirt,2026-08-27
-Wichita Vintage Air Capital T-Shirt,ICT Keepers,Retail,Wichita,KS,20.00,,false,https://shirtmap.com/shirts/wichita-vintage-air-capital-t-shirt,2026-07-27
+Wichita Vintage Air Capital T-Shirt,ICT Keepers,Retail,Wichita,KS,15.00,,false,https://shirtmap.com/shirts/wichita-vintage-air-capital-t-shirt,2026-12-01
 Covington Maifest T-Shirt,Braxton Brewing Company,Brewery / Bar,Covington,KY,25.00,,false,https://shirtmap.com/shirts/covington-maifest-t-shirt,2026-08-17
 The Bourbon Country Distillery Tee,The Kentucky Shop,Retail,Lexington,KY,19.60,,false,https://shirtmap.com/shirts/the-bourbon-country-distillery-tee,2026-11-30
 West Sixth Logo Tee,West Sixth Brewing,Brewery / Bar,Lexington,KY,19.00,,false,https://shirtmap.com/shirts/west-sixth-logo-tee,2026-08-17
@@ -359,7 +359,7 @@ Boneyard Logo Tee,Boneyard Beer,Brewery / Bar,Bend,OR,25.00,,false,https://shirt
 Stacked Logo Tee,10 Barrel Brewing Co.,Brewery / Bar,Bend,OR,25.00,,false,https://shirtmap.com/shirts/stacked-logo-tee,2026-08-17
 Cleanline #45 T-Shirt,Cleanline Surf,Retail,Cannon Beach,OR,18.87,,false,https://shirtmap.com/shirts/cleanline-45-t-shirt,2026-07-27
 Eugene Emeralds One-Color Primary T-Shirt,Eugene Emeralds,Sports,Eugene,OR,20.00,,false,https://shirtmap.com/shirts/eugene-emeralds-one-color-primary-t-shirt,2026-07-27
-GFS Men's Logo T-Shirt - Black,Gorge Fly Shop,Retail,Hood River,OR,24.95,,false,https://shirtmap.com/shirts/gfs-men-s-logo-t-shirt-black,2026-08-03
+GFS Men's Logo T-Shirt - Black,Gorge Fly Shop,Retail,Hood River,OR,12.00,,false,https://shirtmap.com/shirts/gfs-men-s-logo-t-shirt-black,2026-12-03
 pFriem Tropical Hazy IPA Tee,pFriem Family Brewers,Brewery / Bar,Hood River,OR,25.00,,false,https://shirtmap.com/shirts/pfriem-tropical-hazy-ipa-tee,2026-10-27
 Rebel Heart T-Shirt,Rebel Heart Books,Bookshop,Jacksonville,OR,25.00,,false,https://shirtmap.com/shirts/rebel-heart-t-shirt,2026-08-19
 Abominable T-Shirt,Hopworks Urban Brewery,Brewery / Bar,Portland,OR,30.00,,false,https://shirtmap.com/shirts/abominable-t-shirt,2026-08-17
@@ -369,7 +369,7 @@ Heart Logo T-Shirt,Heart Coffee Roasters,Coffee Shop,Portland,OR,28.00,,false,ht
 Powell's P Icon Tee,Powell's Books,Bookshop,Portland,OR,30.00,,false,https://shirtmap.com/shirts/powell-s-p-icon-tee,2026-08-19
 Tie-Dye Tee,Voodoo Doughnut,Restaurant / Food & Drink,Portland,OR,30.00,,false,https://shirtmap.com/shirts/tie-dye-tee,2026-08-27
 Swamp Feelings T-Shirt,Tired Hands Brewing Company,Brewery / Bar,Ardmore,PA,25.00,,false,https://shirtmap.com/shirts/swamp-feelings-t-shirt,2026-08-17
-Circle Drive-In Unisex Heavy Cotton Tee,Circle Drive-In,Event / Festival,Dickson City,PA,26.86,33.24,false,https://shirtmap.com/shirts/circle-drive-in-unisex-heavy-cotton-tee,2026-08-07
+Circle Drive-In Unisex Heavy Cotton Tee,Circle Drive-In,Event / Festival,Dickson City,PA,21.24,26.24,false,https://shirtmap.com/shirts/circle-drive-in-unisex-heavy-cotton-tee,2026-12-05
 Doylestown & Lahaska Bookshops Cat Tee Shirt,Doylestown Bookshop,Bookshop,Doylestown,PA,20.00,,false,https://shirtmap.com/shirts/doylestown-lahaska-bookshops-cat-tee-shirt,2026-08-05
 Little Amps T-Shirt,Little Amps Coffee,Coffee Shop,Harrisburg,PA,25.00,,false,https://shirtmap.com/shirts/little-amps-t-shirt,2026-08-27
 Pocket Tee,Passenger Coffee,Coffee Shop,Lancaster,PA,28.00,,false,https://shirtmap.com/shirts/pocket-tee,2026-08-27
@@ -402,7 +402,7 @@ Red Pocket Tee,Hattie B's Hot Chicken,Restaurant / Food & Drink,Nashville,Tennes
 Tricolor Logo T-Shirt (Navy),Chattanooga FC,Sports,Chattanooga,TN,24.99,29.99,false,https://shirtmap.com/shirts/tricolor-logo-t-shirt-navy,2026-07-31
 Men's Long Sleeve Shirt,Blue Bank Resort,Retail,Hornbeak,TN,29.99,,false,https://shirtmap.com/shirts/men-s-long-sleeve-shirt,2026-08-03
 Green Script Logo Tee,Yee-Haw Brewing Company,Brewery / Bar,Johnson City,TN,24.99,,false,https://shirtmap.com/shirts/green-script-logo-tee,2026-08-17
-White Bijou T-Shirt,Bijou Theatre,Event / Festival,Knoxville,TN,25.00,,false,https://shirtmap.com/shirts/white-bijou-t-shirt,2026-08-03
+White Bijou T-Shirt,Bijou Theatre,Event / Festival,Knoxville,TN,15.00,,false,https://shirtmap.com/shirts/white-bijou-t-shirt,2026-12-04
 Goner T-Shirt - Classic,Goner Records,Retail,Memphis,TN,19.99,29.99,false,https://shirtmap.com/shirts/goner-t-shirt-classic,2026-07-31
 Rendezvous Ringer Shirt,Charlie Vergos' Rendezvous,Restaurant / Food & Drink,Memphis,TN,30.00,,false,https://shirtmap.com/shirts/rendezvous-ringer-shirt,2026-08-27
 Black Logo Tee,Parnassus Books,Bookshop,Nashville,TN,24.00,,false,https://shirtmap.com/shirts/black-logo-tee,2026-08-19
@@ -427,6 +427,7 @@ Truth Brisket Scale Tee,Truth BBQ,Restaurant / Food & Drink,Houston,TX,36.00,,fa
 Classic Kreuz Tee,Kreuz Market,Restaurant / Food & Drink,Lockhart,TX,25.00,,false,https://shirtmap.com/shirts/classic-kreuz-tee,2026-07-27
 Ballroom Throwback T-shirt,Ballroom Marfa,Nonprofit,Marfa,TX,30.00,,false,https://shirtmap.com/shirts/ballroom-throwback-t-shirt,2026-07-27
 Hutchins Barbeque Logo Tee,Hutchins BBQ,Restaurant / Food & Drink,McKinney,TX,25.99,,false,https://shirtmap.com/shirts/hutchins-barbeque-logo-tee,2026-08-27
+The Greatest Gift of All,HelloRuckus,Retail,San Benito,TX,24.99,,false,https://shirtmap.com/shirts/the-greatest-gift-of-all,2026-12-03
 La Barba Logo T-Shirt,La Barba Coffee,Coffee Shop,Draper,UT,30.00,,false,https://shirtmap.com/shirts/la-barba-logo-t-shirt,2026-07-27
 Fisher Classic Text Tee,Fisher Brewing Company,Brewery / Bar,Salt Lake City,UT,20.00,,false,https://shirtmap.com/shirts/fisher-classic-text-tee,2026-08-17
 Milosport Ruff Washed Skull T Shirt,Milosport,Retail,Salt Lake City,UT,31.99,,false,https://shirtmap.com/shirts/milosport-ruff-washed-skull-t-shirt,2026-08-03
